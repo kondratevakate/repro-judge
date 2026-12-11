@@ -1,0 +1,57 @@
+{
+ "protocol": "005",
+ "frozen_commit": null,
+ "run_config": {
+  "run": "rev_001",
+  "backend": "anthropic_api (repro_judge/paper_review/backend.py; runs locally or inside a Modal function)",
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "max_tokens": 32000,
+  "prices_usd_per_mtok": {
+   "input": 4.0,
+   "output": 20.0,
+   "cache_read": 0.2,
+   "cache_write": 5.0,
+   "source": "Anthropic API list price for claude-opus-5-5 (claude-api skill model table, cached 2026-11-03); cache_write = 1.25 x input (5-minute cache)"
+  },
+  "year": 2026,
+  "reps_original": 3,
+  "reps_variant": 1,
+  "m1_num_reflections": 5,
+  "m1_num_fs_examples": 1,
+  "m1_num_reviews_ensemble": 1,
+  "notes": "Sampling parameters cannot be set on claude-opus-5-5; run noise is measured by 3 reps on the original papers. No server-side fallback model: a refusal is recorded as a failed review. The pilot used the Claude Code CLI (claude -p); replaced by the API backend on 2026-12-10 because local runs were too expensive."
+ },
+ "m1_source": "https://github.com/SakanaAI/AI-Scientist commit 22eb79b747d6df6cef821d495b5e99996c9771ee (ai_scientist/perform_review.py, fewshot_examples/132_automated_relational.*), fetched 2026-12-10 via gh api; not stored in git (custom licence)",
+ "m1_vendor_sha256": {
+  "132_automated_relational.json": "a5a8aa30a6d2d3c4829293738124cb6fefaeaf36e5870394e3774fa00cca66a8",
+  "132_automated_relational.txt": "44c80d1808917182cdea6ee47d911221975710e3a901f32a397ce5a35f314272",
+  "perform_review.py": "903380395f0f28993e432ab2abd59f300010fc8e9057b1aedeb54c4396dca004"
+ },
+ "cost_estimate": {
+  "date": "2026-12-10",
+  "prices": "claude-opus-5-5 at Anthropic API list price: $4/1M input, $20/1M output, $0.20/1M cache read (claude-api skill model table, cached 2026-11-03). The API backend computes cost_usd per call from the returned usage at these rates.",
+  "inputs": "paper text 31-53k chars = 8-13k tokens (mean ~11k); A1 system ~0.5k; M1 few-shot paper 61k chars = ~15k tokens; thinking at effort medium counted as output, assumed ~4k tokens per full review",
+  "reviews": "5 papers x (3 reps orig + 1 rep each of E6, 7a, 7b, 7c) = 35 reviews per arm",
+  "per_review_usd": {
+   "A1": 0.13,
+   "M1": 0.52,
+   "M2": 0.99
+  },
+  "per_review_calls": {
+   "A1": 1,
+   "M1": "up to 5 (resumed session, cached history)",
+   "M2": 8
+  },
+  "total_usd": {
+   "A1": 4.6,
+   "M1": 18.2,
+   "M2": 34.7,
+   "all": 57.5
+  },
+  "calls_total": "about 490",
+  "cap_usd": 90,
+  "cap_rule": "paper_review.py check_budget refuses to start a review once the summed cost_usd of all reviews and failed reviews under runs/<run> reaches the cap (the last review may overshoot by one review, about $1); the first review (A1, one paper, orig, rep 1) is a smoke test whose measured cost replaces the per-review assumption before the rest starts",
+  "status": "awaiting Kate's OK on the total"
+ }
+}

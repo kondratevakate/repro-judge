@@ -1,0 +1,35 @@
+{
+ "year": 2026,
+ "main_pages": 10,
+ "source": "Field names: public MIDL 2026 Official_Review R9XnjPwZ6M (forum qMy4m0p5al), read via api2.openreview.net on 2026-12-10. Scale labels and field descriptions: MIDL 2025 per-submission Official_Review invitation (MIDL.io/2025/Conference/Submission<N>/-/Official_Review, expired, readable with expired=true), read 2026-12-10. The MIDL 2026 invitation is not readable (403 for the venue-level one, empty for per-submission ones), so the 2026 labels are assumed equal to 2025; the 2026 ratings use the same integers 1-5 (606 public reviews checked). MIDL 2024 used the same labels.",
+ "rating_compared_to": "final_rating (Kate 2026-12-10, option A: the AI reviews the camera-ready PDF, which already includes post-rebuttal changes); preliminary_rating is reported as a secondary target",
+ "fields": [
+  "summary: In 3-5 sentences, describe the key ideas, experiments, and their significance.",
+  "strengths: What are the strengths of the paper? Clearly explain why these aspects of the paper are valuable. Rate the paper on the basis of its scientific merits and potential value to the community. If a method is interesting and shows potential, it is ok if it does not outperform the state of the art on benchmarks. Apart from novelty, check if structure and language of the paper are appropriate, the paper follows general scientific principles, and adequately addresses prior work.",
+  "weaknesses: What are the weaknesses of the paper? Clearly explain why these aspects of the paper are weak, taking the paper type (method or validation paper) into account. Be factual and non-emotional. Criticism should be constructive. Claims of 'not new' or 'this is well known' MUST be explained and substantiated by concrete references to prior work. References to non-peer-reviewed papers such as ArXiv do NOT count as prior work and should have no impact on your assessment of the novelty. Publicly available source code or datasets are a plus but not mandatory.",
+  "confidence: one integer from the confidence scale.",
+  "detailed_comments: List any further comments and suggestions for minor improvements or clarifications in the paper.",
+  "questions_to_address_in_the_rebuttal: What would you like the authors to address in their rebuttal? (Focus on points that might change your mind.)",
+  "preliminary_rating: one integer from the rating scale.",
+  "justification_of_the_preliminary_rating: Please justify your rating."
+ ],
+ "fields_not_asked": {
+  "final_rating, justification_of_final_rating": "set after the rebuttal, which the AI reviewer does not see",
+  "confidentiality_llm_acknowledgment": "a reviewer declaration, not part of the assessment",
+  "recommendation, special_issue": "MIDL 2025 optional fields (oral/poster/award, MELBA); not in the 2026 review R9XnjPwZ6M"
+ },
+ "rating_scale": {
+  "5": "Strong accept",
+  "4": "Weak accept",
+  "3": "Borderline",
+  "2": "Weak reject",
+  "1": "Strong reject"
+ },
+ "confidence_scale": {
+  "5": "The reviewer is absolutely certain that the evaluation is correct and very familiar with the relevant literature",
+  "4": "The reviewer is confident but not absolutely certain that the evaluation is correct",
+  "3": "The reviewer is fairly confident that the evaluation is correct",
+  "2": "The reviewer is willing to defend the evaluation, but it is quite likely that the reviewer did not understand central parts of the paper",
+  "1": "The reviewer's evaluation is an educated guess"
+ }
+}

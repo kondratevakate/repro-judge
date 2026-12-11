@@ -130,6 +130,20 @@ python mutation/run.py run
 
 No results yet; they will go to `runs/mut_001`.
 
+## Paper review vs MIDL human ratings (protocol 005, pilot, not yet run)
+
+A second mode next to the logbook judge: LLM reviewers (A1 single prompt, M1 AI Scientist reviewer,
+M2 staged reviewer) rate MIDL 2026 papers on the MIDL form, and the ratings are compared with the human
+OpenReview ratings, on original papers and on deterministic edits (inserted number error E6, edits 7a-7c in
+`mutation/paper_edits.py`). Protocol: `protocols/005_paper_review_midl.md`; frozen settings and the $90 cap:
+`protocols/005_frozen.json`. Inputs stay outside git in the folder named by `REPRO_JUDGE_PAPER_DATA`.
+
+```bash
+export REPRO_JUDGE_PAPER_DATA=/path/to/midl2026-openreview/pilot-2026-12-10
+python paper_review.py variants --pid W9eWUriVG9
+python paper_review.py review --arm A1 --pid W9eWUriVG9 --variant orig --rep 1 --dry-run
+```
+
 ## Setup
 
 ```powershell

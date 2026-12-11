@@ -1,0 +1,13 @@
+{
+ "selected": "2026-12-10",
+ "rule": "see eligible.json selection_rule",
+ "browser_sha256_16": {"W9eWUriVG9": "57fb0c0719819757", "e8Snx9Tk3E": "f07a5319178e83dd", "Q3gnwqBy9v": "90804fe80d555446", "6cdoQtJeA3": "ac0dc439d3b1b298", "EEFzQ4bRTo": "0e330ce577073422"},
+ "papers": [
+  {"forum": "W9eWUriVG9", "number": 116, "stratum": "high", "final": [5, 5, 5], "preliminary": [5, 4, 5], "pmlr": "dannecker26a"},
+  {"forum": "e8Snx9Tk3E", "number": 35, "stratum": "high", "final": [5, 5, 5], "preliminary": [5, 4, 4], "pmlr": "wang26c"},
+  {"forum": "Q3gnwqBy9v", "number": 49, "stratum": "borderline", "final": [4, 4, 4], "preliminary": [3, 3, 3], "pmlr": "chen26b"},
+  {"forum": "6cdoQtJeA3", "number": 41, "stratum": "low", "final": [3, 2, 2], "preliminary": [3, 2, 2], "pmlr": "liu26a", "note": "meta-review recommended Reject; PCs accepted"},
+  {"forum": "EEFzQ4bRTo", "number": 55, "stratum": "low", "final": [2, 4, 3], "preliminary": [2, 2, 2], "pmlr": "mgboh26a"}
+ ],
+ "version_limitation": "PDFs are PMLR v315 camera-ready (Kate's decision 2026-12-10: option A). Reviewers saw the submission version, which is not public. Meta-reviews of W9eWUriVG9, Q3gnwqBy9v and EEFzQ4bRTo name experiments added after the rebuttal. AI ratings are compared to final_rating; expect an upward bias and fewer findable weaknesses."
+}
